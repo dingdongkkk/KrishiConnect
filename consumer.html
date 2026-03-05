@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marketplace – KrishiConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <nav id="navbar"></nav>
+
+  <div class="consumer-wrap">
+    <!-- Promo Banner -->
+    <div style="background:linear-gradient(90deg,#1a5c38,#2e8b57);color:#fff;border-radius:14px;padding:16px 24px;margin:16px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+      <div>
+        <strong style="font-size:1rem;">🌿 Farm Fresh Sale — Up to 30% off on Vegetables!</strong>
+        <p style="font-size:0.82rem;opacity:0.85;margin-top:2px;">Use code KRISHI30 · Today only</p>
+      </div>
+      <span style="background:rgba(255,255,255,0.2);padding:6px 16px;border-radius:20px;font-size:0.82rem;font-weight:700;">Shop Now →</span>
+    </div>
+
+    <!-- Category Pills -->
+    <div class="filters-section">
+      <div id="catPills" style="display:flex;gap:8px;flex-wrap:wrap;flex:1;"></div>
+      <select class="filter-select" id="filterLocation">
+        <option value="All">All Locations</option>
+      </select>
+    </div>
+
+    <!-- Featured / Scrolling Row -->
+    <div class="section-head">
+      <h2>⚡ Today's Fresh Picks</h2>
+      <a href="#">See all</a>
+    </div>
+    <div class="product-row" id="featuredRow"></div>
+
+    <!-- Full Grid -->
+    <div class="section-head">
+      <h2>🌾 All Products</h2>
+      <a href="#">Browse all</a>
+    </div>
+    <div id="productGrid"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>initConsumer();</script>
+</body>
+</html>

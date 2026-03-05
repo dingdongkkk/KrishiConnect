@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KrishiConnect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Nunito',sans-serif;min-height:100vh;background:linear-gradient(135deg,#0d3b1e,#1a5c38,#0a4a2a);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px}
+    .logo{font-size:3.5rem;margin-bottom:10px}
+    h1{font-family:'Playfair Display',serif;color:#fff;font-size:2.8rem;text-align:center;margin-bottom:10px}
+    h1 span{color:#7dd4a0}
+    p{color:rgba(255,255,255,0.7);font-size:1.05rem;text-align:center;margin-bottom:50px;max-width:480px}
+    .cards{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;max-width:800px}
+    .card{background:rgba(255,255,255,0.1);border:1.5px solid rgba(255,255,255,0.2);border-radius:22px;padding:36px 30px;flex:1;min-width:260px;max-width:340px;text-align:center;cursor:pointer;transition:all 0.2s;text-decoration:none}
+    .card:hover{transform:translateY(-6px);background:rgba(255,255,255,0.18);box-shadow:0 20px 50px rgba(0,0,0,0.3)}
+    .card-emoji{font-size:3rem;margin-bottom:14px}
+    .card h2{color:#fff;font-size:1.4rem;margin-bottom:8px}
+    .card p{color:rgba(255,255,255,0.65);font-size:0.9rem;line-height:1.6;margin-bottom:20px}
+    .btn{display:inline-block;padding:11px 26px;border-radius:50px;font-weight:800;font-size:0.9rem}
+    .btn-g{background:#25D366;color:#fff}
+    .btn-b{background:#2196F3;color:#fff}
+    .foot{margin-top:50px;color:rgba(255,255,255,0.3);font-size:0.82rem;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="logo">🌿</div>
+  <h1>Krishi<span>Connect</span></h1>
+  <p>Farm fresh produce, directly to you. Zero middlemen. Fair prices. Always.</p>
+  <div class="cards">
+    <a class="card" href="bot-app/index.html">
+      <div class="card-emoji">👨‍🌾</div>
+      <h2>I'm a Farmer</h2>
+      <p>List produce via our smart WhatsApp bot. Get MSP alerts. Reach buyers in seconds.</p>
+      <span class="btn btn-g">Open Farmer Bot →</span>
+    </a>
+    <a class="card" href="consumer.html">
+      <div class="card-emoji">🛒</div>
+      <h2>I'm a Buyer</h2>
+      <p>Browse fresh produce from local farmers. Filter, order, and connect directly.</p>
+      <span class="btn btn-b">Browse Marketplace →</span>
+    </a>
+  </div>
+  <div class="foot">KrishiConnect · Zero Middlemen · Built for Bharat 🇮🇳</div>
+</body>
+</html>
